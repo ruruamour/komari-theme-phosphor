@@ -1,0 +1,15 @@
+{
+  "name": "komari-theme-phosphor",
+  "version": "1.0.0",
+  "description": "复古终端风监控主题：tmux 状态栏、htop 节点表、btop 面板、盲文带宽图与 neofetch 详情页 / Retro terminal dashboard with tmux bar, htop table, btop panes, braille graphs and neofetch detail view.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/jetbrains-mono": "^5.3.0",
+    "esbuild": "^0.28.2"
+  }
+}

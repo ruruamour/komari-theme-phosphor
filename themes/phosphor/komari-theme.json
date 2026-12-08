@@ -1,0 +1,82 @@
+{
+  "name": "Phosphor · 终端",
+  "short": "phosphor",
+  "description": "复古终端风监控主题：tmux 状态栏、htop 节点表、btop 面板、盲文带宽图与 neofetch 详情页 / Retro terminal dashboard with tmux bar, htop table, btop panes, braille graphs and neofetch detail view.",
+  "version": "1.0.0",
+  "author": "ruruamour",
+  "url": "https://github.com/ruruamour/komari-theme-phosphor",
+  "preview": "preview.webp",
+  "configuration": {
+    "type": "managed",
+    "name": {
+      "zh-CN": "Phosphor 主题设置",
+      "en": "Phosphor settings"
+    },
+    "data": [
+      {
+        "type": "title",
+        "name": {
+          "zh-CN": "外观",
+          "en": "Appearance"
+        }
+      },
+      {
+        "key": "color",
+        "type": "select",
+        "options": "Green,Amber,Cyan,White",
+        "default": "Green",
+        "name": {
+          "zh-CN": "荧光色",
+          "en": "Phosphor colour"
+        },
+        "help": {
+          "zh-CN": "Green 经典绿屏 / Amber 琥珀单色显示器 / Cyan 青色 / White 白色",
+          "en": "Green classic, Amber monochrome monitor, Cyan, or White"
+        }
+      },
+      {
+        "key": "crt",
+        "type": "switch",
+        "default": true,
+        "name": {
+          "zh-CN": "CRT 效果",
+          "en": "CRT effects"
+        },
+        "help": {
+          "zh-CN": "扫描线、暗角与文字辉光",
+          "en": "Scanlines, vignette and text glow"
+        }
+      },
+      {
+        "key": "showBanner",
+        "type": "switch",
+        "default": true,
+        "name": {
+          "zh-CN": "显示 ASCII 横幅",
+          "en": "Show ASCII banner"
+        }
+      },
+      {
+        "type": "title",
+        "name": {
+          "zh-CN": "节点列表",
+          "en": "Node list"
+        }
+      },
+      {
+        "key": "defaultView",
+        "type": "select",
+        "options": "table,panes",
+        "default": "table",
+        "name": {
+          "zh-CN": "默认视图",
+          "en": "Default view"
+        },
+        "help": {
+          "zh-CN": "table 为 htop 风格表格，panes 为 btop 风格面板（访客的选择会被记住）",
+          "en": "table = htop-style list, panes = btop-style boxes (visitors' choice is remembered)"
+        }
+      }
+    ]
+  }
+}
